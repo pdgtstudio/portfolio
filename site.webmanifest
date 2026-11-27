@@ -1,0 +1,13 @@
+{
+  "name": "PDGT Studio",
+  "short_name": "PDGT",
+  "description": "Your Ideas. Our Execution. AI agents, data engineering, ML and web apps.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#004997",
+  "icons": [
+    { "src": "assets/logo/pdgt-icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/logo/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

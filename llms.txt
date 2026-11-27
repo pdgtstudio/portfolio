@@ -1,0 +1,41 @@
+# PDGT Studio
+
+> PDGT Studio is a software and AI development studio based in India that works remotely with clients worldwide. Tagline: "Your Ideas. Our Execution." We take a client's idea from first call to launch: AI agents, data platforms, machine learning models and web apps.
+
+## Contact
+
+- Email: pdgt.studio@gmail.com
+- Phone / WhatsApp: +91 7382478195
+- Phone / WhatsApp: +91 9676289634
+- Website: https://pdgtstudio.example/
+
+## Services
+
+- AI sales and support agents: WhatsApp and website agents that reply instantly, qualify leads, book meetings, update the CRM and hand over to a human.
+- Voice agents: multilingual agents that understand voice notes and calls and reply with natural speech.
+- Knowledge assistants (RAG): answer staff and customer questions from company documents, with sources and guardrails.
+- AI data engineering: pipelines and warehouses with Airflow, dbt, Databricks, PySpark and BigQuery.
+- ML, forecasting and computer vision: sales and demand forecasting, lead and churn scoring, OCR and object detection.
+- Web apps, SEO and GEO: websites, FastAPI and React apps and real-time dashboards, deployed on AWS or Google Cloud. Includes SEO (meta tags, Schema.org structured data, sitemaps, Core Web Vitals) and GEO, Generative Engine Optimization (llms.txt, AI-crawler access, answer-ready content), so businesses are found on Google and recommended by AI assistants like ChatGPT, Claude, Perplexity and Google AI Overviews.
+
+## Industries served
+
+Real estate, education, healthcare, finance and loans, retail and e-commerce, travel and hospitality, and SaaS and B2B.
+
+## How we work
+
+1. Free 30-minute discovery call.
+2. Fixed written quote within 48 hours, including expected monthly running cost.
+3. Build and test with early working demos.
+4. Launch with monitoring and human handoff; 30 days of fixes included, ongoing support optional.
+
+## Key facts
+
+- Clients: worldwide (UK, Europe, US), working remotely.
+- Pricing: fixed quote per project after a free call; no hourly surprises.
+- Data safety: read-only access where possible, data stays in the client's cloud, NDA available.
+- Tech: LangGraph, LangChain, MCP, OpenAI, Claude, Gemini, hybrid RAG, Airflow, dbt, Databricks, PyTorch, XGBoost, OpenCV, YOLO, FastAPI, React, Docker, AWS, Google Cloud.
+
+## Pages
+
+- [Home](https://pdgtstudio.example/): services, case studies, process, FAQ and contact form.
